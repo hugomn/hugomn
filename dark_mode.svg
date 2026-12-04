@@ -49,7 +49,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text x="470" y="430" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8d96a0">STARS</text>
 <text x="635.6" y="404" font-size="28" font-weight="700" fill="#e6edf3" id="repo_data">104</text>
 <text x="635.6" y="430" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8d96a0">REPOSITORIES</text>
-<text x="801.2" y="404" font-size="28" font-weight="700" fill="#e6edf3" id="follower_data">48</text>
+<text x="801.2" y="404" font-size="28" font-weight="700" fill="#e6edf3" id="follower_data">47</text>
 <text x="801.2" y="430" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8d96a0">FOLLOWERS</text>
 </g>
 </svg>
